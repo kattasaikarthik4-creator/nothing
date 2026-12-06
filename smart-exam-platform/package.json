@@ -1,0 +1,25 @@
+{
+  "name": "smart-exam-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "student-portal",
+    "admin-generator"
+  ],
+  "scripts": {
+    "dev:student": "npm run dev --workspace=student-portal",
+    "dev:admin": "npm run dev --workspace=admin-generator",
+    "build:student": "npm run build --workspace=student-portal",
+    "build:admin": "npm run build --workspace=admin-generator",
+    "build": "npm run build:student && npm run build:admin",
+    "install:all": "npm install && npm install --workspace=student-portal && npm install --workspace=admin-generator",
+    "db:init": "cd backend && python -m database.init_db",
+    "db:seed": "cd backend && python -m database.seed.seed",
+    "backend:dev": "cd backend && uvicorn main:app --reload",
+    "migrate": "cd backend && alembic upgrade head",
+    "migrate:create": "cd backend && alembic revision --autogenerate -m"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

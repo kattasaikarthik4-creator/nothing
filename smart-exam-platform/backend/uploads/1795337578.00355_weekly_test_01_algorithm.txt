@@ -1,0 +1,349 @@
+1 
+ Branch : CSE/IT  Batch : Hinglish 
+WEEKLY TEST – 01 
+Subject : Algorithm 
+Topic : Analysis of Algorithm  
+Q.1 to 5 Carry ONE Mark Each
+[MCQ] 
+1. sort the functions in increasing order of asymptotic (big
+– O) complexity
+f1(n) = n0.999999 logn
+f2(n) = 10000000n
+f3(n) = 1.000001n 
+f4(n) = n2
+(a) f1(n), f2(n), f4(n), f3(n)
+(b) f3(n), f4(n), f2(n), f1(n)
+(c) f2(n), f4(n), f1(n), f3(n)
+(d) None of these
+[MCQ] 
+2. Sort the function in decreasing order of asymptotic (big
+– O) complexity: -
+f1(n) = 
+100000022
+f2(n) = 
+n1000002
+f3(n) = 
+nn
+(a) f2(n), f1(n), f3(n) (b) f3(n), f1(n), f2(n)
+(c) f1(n), f3(n), f2(n) (d) None of these
+[MCQ] 
+3. We know that O(g(n))
+( )
+( ) ( )
+0
+0
+: There exist positive constant c and n
+Such that 0 c.g ,for all n n
+=   
+fn
+f n n
+Given that f(n) = 10n2 + 100 and g(n) = 2n; 
+where n and no are both positive integers.  
+if c = 0.125 then for which value of n0,  
+f(n) = O(g(n))? 
+(a) 12 (b) 13
+(c) 14 (d) 15
+[MCQ] 
+4. Suppose that there are 3 programs X1, X2 and X3
+having time complexities f 1(n), f 2(n) an d f 3(n)
+respectively. Such that f 1(n) is O(f 2(n)), f 2(n) is
+O(f1(n)), f1(n) is O(f3(n)) and f3(n) is not O(f1(n)). Then
+which one of the statements is true from the following
+statements?
+(a) X3 is always faster than X1 and X2 for very large
+size inputs
+(b) X1 is faster than X2 and X3 for very large inputs
+(c) X3 is slower than X1 and X2 for very large input
+(d) X2 is faster than X1 and X3 for very large size
+inputs
+[MCQ] 
+5. Let f(n) = 
+logloglog n and 
+303030g(n) 2= then which 
+one of the following is true?
+(i) f(n) = (g(n))
+(ii) f(n) = (g(n))
+(iii) f(n) = O(g(n))
+(iv) f(n) = (g(n))
+(a) (i), (ii) and (iii) only
+(b) (ii), (iii) and (iv) only
+(c) (ii) and (iv) only
+(d) (iv) only
+Maximum Marks 15
+
+
+ 
+2 
+Q.5 to 10 Carry TWO Mark Each 
+[MCQ] 
+6. Consider the following code. 
+ int a = 0; 
+ for(int x = 0; x < n; x ++) { 
+  if (x%5==0){ 
+   for (int y = 0; y < n; y ++){ 
+    if (x  = = y) 
+    a+ = x * y ) 
+   }  
+ } 
+}  
+What is the highest asymptotic worst case time 
+complexity of above code fragment?   
+  (a)  O(n2) (b)  
+( )On  
+ (c)  O(n) (d)  O(log n)  
+ 
+[MCQ] 
+7. Arrange following function in the ascending order 
+growth rate. 
+ f1 = (1 + 0.0001)n,
+logn
+2fn = , 
+( )
+n
+3f 1.005=  
+ 
+( )
+n
+4f logn= , 
+( )
+2log n
+5fn =   
+  (a)  f2, f5, f3, f4, f1 (b)  f3, f4, f2, f5, f1 
+ (c)  f2, f5, f1, f3, f4 (d)  None of the above 
+ 
+[MCQ] 
+8.  What is the time complexity of the following code ? 
+ for (a = 0; a < n – 2; a ++) 
+ { 
+  for (b = 0; b < 100 ; b = b + 2) 
+   { 
+    for (c = 1; c < 8*n; c ++) 
+      { 
+                                  ---------- 
+                                  ---------- 
+                                  ---------- 
+      } 
+  } 
+ }  
+  (a)  O(n3) (b)  O(n2) 
+ (c)  O(logn) (d)  O(n) 
+ 
+[NAT] 
+9. How many of the following statements is/are 
+false____. 
+  (i)  
+( )10 n logn O n+=   
+ (ii)  
+( )n logn O logn+=  
+ (iii)  
+( )n logn n+ =   
+ (iv)  
+( )n log n n+ =  
+         
+[MCQ] 
+10. Consider the following recursion function  
+ P(n) 
+ { 
+   if (n < = 0) 
+   return 1; 
+  else if (n% 2 = = 0) 
+ return P(n – 1); 
+ else 
+ return P(n–2); 
+ } 
+ What is the time complexity of above code?   
+ (a)  θ(logn) (b)  θ(2n) 
+ (c)  θ(n) (d)  none of these 
+ 
+ 
+ 
+  
+
+ 
+3 
+Answer Key 
+ 
+1. (a) 
+2. (d) 
+3. (d) 
+4. (c) 
+5. (c) 
+6. (a) 
+7. (a) 
+8. (b) 
+9. (2) 
+10. (c)
+  
+
+ 4 
+Hints and Solutions 
+1. (a) 
+ The correct order of these functions is  
+ f1(n), f 2(n), f 4(n), f 3(n). To see why , f1(n) gro ws 
+asymptotically slower than f2(n), recall that for any c > 
+0, log n is O(nc). Therefore, we have  
+ f1(n) = n 0.999999 logn = 0(n 0.999999.n0.000001) = O(n) = 
+O(f2(n)) 
+ The function f 2(n) is linear, while function f 4(n) is 
+quadratic, So f 2(n) is O(f4(n)). Finally, we know that 
+f3(n) is exponential, which grows faster than quadratic, 
+So, f4(n) is O(f3(n)). 
+  
+2. (d) 
+ The correct order of these functions is f2(n), f3(n), f1(n) 
+in decreasing order. The variable n never appears in the 
+formula f 1(n). So despite the multiple exponentials, 
+f1(n) is constant. Hence it is asymptotically smaller 
+than f3(n) which does grow with ‘n’.  
+ 𝑓2(𝑛)= 2100000𝑛 𝑓3(𝑛)= 𝑛√𝑛 
+ n = 1         2100000×1 > 1√1 
+ n = 2 
+100000 22 2 2    
+    ⁝ 
+              ⸫ f2(n) > f3(n) 
+ Option (a), (b), (c) are not correct option. 
+  So, f2(n) f3(n) f1(n) is correct decreasing order. 
+ Hence option (d) is correct. 
+ 
+   
+3. (d) 
+ Given C = 0.125 
+ f(n) ≤ C.g(n) 
+ 10n2 + 100 ≤ 0.125 × 2n 
+ We need to check from n = 1 to 15 
+ So, if n = 15 
+ 10 * (15)2 + 100 ≤ 0.125 × 215 
+ 2250 + 100 ≤ 0.125 × 32768 
+ 2350 ≤ 4096 (True) 
+ 
+ 
+4. (c) 
+ Given,  f1(n) = O(f2(n)) 
+    f2(n) = O(f1(n)) 
+    f1(n) = O(f3(n)) 
+    f3(n)  O(f1(n)) 
+ The above functions conclude that, growth of f3 is 
+larger than the growth rate of f1 and f2. 
+ ⸫ x3 is slower than x1 or x2. 
+ 
+ 5. (c) 
+ f(n) = 
+logloglog n , 
+202020g(n) 2=  
+ f(n) = (g(n) because g(n) is constant and  
+ f(n) is depending on 2 ,therefore it is correct. 
+ f(n)  O(g(n)) because f(n) is greater than g(n) 
+ f(n) = w(g(n)) because f(n) > g(n) ,Correct. 
+ ⸫ (ii) and (iv) are true. 
+ 
+6. (a) 
+ The inner most loop (if statement) executes per loop, 
+we must check x = = y  is true one per each iteration. 
+This will take some non-zero constant amount of time. 
+So the innermost loop will perform approximately n 
+work.  
+ The outer most loop and if statement will perform ‘n’ 
+work during only 1/5th of the iteration and will perform 
+a constant amount of wort in the remaining 4/5th of the 
+time. 
+ So, total amount of work done is approximately  
+n 4nn155 + 
+ 
+ ∴ T(n) = 
+2n 4n
+55+  
+
+ 
+5 
+ Which is O(n2) 
+ 
+ 
+7. (a) 
+ As we can see f1 and f3 are similar so lets compare these 
+first. 
+ f1 = (1 + 0.0001)n  
+ 
+( )
+n
+3f 1.005=  
+ ∴ By seeing n and 
+n  in exponents we can conclude 
+that f1 > f3   ….. (a) 
+ Now comparing f2, f4, and f5 
+ 
+( )
+logn
+2fn = , taking log  
+ 
+lognlog n  
+ 
+( )
+n
+4f logn= , taking log 
+ 
+( )n log logn  
+ 
+( )
+2log n
+5fn = , taking log  
+ 
+( )
+2log n log n  
+ Form above we can clearly see that 
+ f5 > f2 and f4 > f5 because of 
+n logn  ……. (b) 
+ Now comparing f1 and f2 
+ (1 + 0.0001)n = 
+( )
+log n
+n  
+ Taking log on both sides we get 
+ n log 1.001 = 
+lognlog n   
+ By comparing above we can clearly say that ‘n’ of 
+f1 will always be greater and n makes greater than 
+f2.  
+ ∴ f1 > f2    …..(c) 
+ and similarly f5 > f1    …..(d) 
+ also, f1 > f4  solving by using log ….(e) 
+ ∴ from (a), (b), (c), (d) and (e) 
+ We can conclude that 
+ f1 > f4 > f3 > f5 > f2 
+ ∴ f2 f5 f3 f4 f1 is correct answer. 
+8. (b) 
+ • a ranging from 0 t n – 2 in first loop so it is 
+O(n) 
+ • b is ranging from 0 to 100 which is constant 
+time in 2nd (inner loop) so O(1)  
+ • C is ranging from 1 to 8 n inner loop so it is O 
+(n) 
+  n * 1 * n which is n2 
+ ∴ O(n2), so option (b) is correct.  
+ 
+9. (2) 
+ (i) 
+( )10 n logn O n+=  Correct, because 
+ ∴ 
+nn  
+ (ii) 
+( )n logn O logn+=  incorrect because  
+  
+n logn  
+ (iii) √𝑛+𝑙𝑜𝑔𝑛 = 𝜃(𝑛) incorrect it should be O(n) or 
+θ(log) 
+ (iv) 
+n logn n+ = , Correct 
+  
+10. (c) 
+ One of P(n – 1) of P(n – 2) will be called , 
+ In worst case 
+ T(n) = T(n – 1) + O(1) 
+ T(n) = θ(n) 
+ 
+ 
+ 
+ 
+ 
+ 
+For more questions, kindly visit the library section: Link for web:  https://smart.link/sdfez8ejd80if  
+PW Mobile APP: https://smart.link/7wwosivoicgd4  

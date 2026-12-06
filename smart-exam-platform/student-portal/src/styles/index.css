@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #061744;
+  --coral: #F26345;
+  --light-gray: #EEEEEE;
+  --white: #FFFFFF;
+  --charcoal: #252525;
+  --muted-gray: #8A8A8A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--white);
+  color: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-coral text-white px-6 py-3 rounded-lg font-medium hover:bg-coral/90 transition-colors focus:outline-none focus:ring-2 focus:ring-coral focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-navy text-white px-6 py-3 rounded-lg font-medium hover:bg-navy/90 transition-colors focus:outline-none focus:ring-2 focus:ring-navy focus:ring-offset-2;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-navy text-navy px-6 py-3 rounded-lg font-medium hover:bg-navy hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-navy focus:ring-offset-2;
+  }
+  
+  .btn-danger {
+    @apply bg-red-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-coral focus:border-transparent transition-shadow;
+  }
+  
+  .card {
+    @apply bg-light-gray rounded-xl p-6 shadow-sm;
+  }
+  
+  .card-white {
+    @apply bg-white rounded-xl p-6 shadow-sm border border-gray-100;
+  }
+  
+  .nav-link {
+    @apply text-white/80 hover:text-white transition-colors px-4 py-2 rounded-lg hover:bg-white/10;
+  }
+  
+  .nav-link-active {
+    @apply text-coral bg-white/10;
+  }
+  
+  .sidebar-link {
+    @apply flex items-center gap-3 text-white/80 hover:text-white transition-colors px-4 py-3 rounded-lg hover:bg-white/10;
+  }
+  
+  .sidebar-link-active {
+    @apply text-coral bg-white/10 border-l-4 border-coral;
+  }
+  
+  .exam-card {
+    @apply bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow;
+  }
+  
+  .status-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .status-answered {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .status-unanswered {
+    @apply bg-gray-100 text-gray-800;
+  }
+  
+  .status-marked {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .status-not-visited {
+    @apply bg-gray-100 text-gray-500;
+  }
+  
+  .timer-warning {
+    @apply text-coral animate-pulse;
+  }
+  
+  .timer-danger {
+    @apply text-red-600 animate-pulse;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

@@ -1,0 +1,74 @@
+# Smart Exam Platform - Run Instructions
+
+## Prerequisites
+- Node.js 18+
+- Python 3.11+
+- npm
+
+## Quick Start (3 Terminals)
+
+### Terminal 1 - Backend (FastAPI on :8000)
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload --port 8000
+```
+
+### Terminal 2 - Student Portal (Vite on :5173)
+```bash
+cd student-portal
+npm install
+npm run dev
+```
+
+### Terminal 3 - Admin Generator (Vite on :5174)
+```bash
+cd admin-generator
+npm install
+npm run dev
+```
+
+## Alternative: Using Root Package.json (Recommended)
+
+```bash
+# From repo root
+npm run install:all    # Installs all dependencies
+npm run db:init        # Initializes SQLite database
+
+# Then run each in separate terminals:
+npm run backend:dev    # Terminal 1
+npm run dev:student    # Terminal 2
+npm run dev:admin      # Terminal 3
+```
+
+## Access URLs
+- **Student Portal**: http://localhost:5173
+- **Admin Generator**: http://localhost:5174
+- **Backend API**: http://localhost:8000
+- **API Docs (Swagger)**: http://localhost:8000/docs
+
+## Default Credentials
+- **Student**: student@example.com / student123
+- **Admin**: admin@example.com / admin123
+
+## Database
+- Development: SQLite (`backend/exam_platform.db`)
+- Run migrations: `cd backend && alembic upgrade head`
+- Create migration: `cd backend && alembic revision --autogenerate -m "message"`
+
+## Useful Commands
+```bash
+# Frontend
+cd student-portal && npm run build   # Production build
+cd student-portal && npm run lint    # ESLint
+
+# Backend
+cd backend && pytest                 # Run tests
+cd backend && python -m database.seed.seed  # Seed demo data
+```
+
+## Troubleshooting
+- If backend fails to start: ensure all pip packages installed (`pip install -r requirements.txt`)
+- If pymupdf fails on Windows: `pip install pymupdf --only-binary=:all:`
+- If ports in use: kill existing node/python processes on 5173, 5174, 8000
+- White screen on frontend: ensure backend is running on :8000
